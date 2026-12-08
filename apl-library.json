@@ -1,0 +1,20 @@
+{
+  "name": "pintl",
+  "package": "pintl",
+  "version": "1.0.0",
+  "title": "مكتبة pintl — مكتبة pintl للغة APL للغة APL",
+  "description": "مكتبة pintl للغة APL. كلمات عربية للغة APL تلف حزمة pintl.",
+  "entry": "pintl_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "pintl"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "pintl"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-pintl"
+}
