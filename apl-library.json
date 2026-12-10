@@ -3,7 +3,7 @@
  "package": "pintl",
  "version": "1.0.0",
  "title": "مكتبة pintl للغة APL",
- "description": "مكتبة pintl للغة APL. كلمات عربية للغة APL تلف حزمة pintl.",
+ "description": "ترجمة الواجهات إلى لغات متعددة بأسماء عربية: اللغات والسلاسل والتحميل.",
  "entry": "pintl_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
